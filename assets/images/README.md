@@ -1,0 +1,1 @@
+﻿Representative editorial imagery currently loads from the Unsplash CDN in index.html. Replace these remote URLs with salon-approved local photos when available. Gallery imagery is explicitly identified as illustrative and is not presented as verified MUSK photography.
